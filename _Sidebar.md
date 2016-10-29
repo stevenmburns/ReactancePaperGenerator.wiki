@@ -1,3 +1,3 @@
-[Home]
+[[Home]]
 
-[Software-only-implementation]
+[[Software-only-implementation]]
