@@ -1,6 +1,4 @@
-#Welcome to the HARP 2.0 HLS wiki!
-
-##This is a simple Wiki. I'm just trying to test it out.
+#This is a simple Wiki. I'm just trying to test it out.
 
 ```
 This is code
